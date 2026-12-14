@@ -1,3 +1,4 @@
+import { MessageCircle, Mail, Code2 } from "lucide-react";
 import "../styles/Contact.css";
 
 function Contact() {
@@ -15,18 +16,24 @@ function Contact() {
 
         <div className="contact-cards">
           <a
-            href="https://wa.me/584242235990"
+            href="https://wa.me/584120000000"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-card"
           >
+            <div className="contact-icon">
+              <MessageCircle size={22} />
+            </div>
             <span className="contact-label">WhatsApp</span>
-            <span className="contact-value">Enviar mensaje directo →</span>
+            <span className="contact-value">Enviar mensaje directo</span>
           </a>
 
-          <a href="mailto:anthonydev45@gmail.com" className="contact-card">
+          <a href="mailto:anthony184514@gmail.com" className="contact-card">
+            <div className="contact-icon">
+              <Mail size={22} />
+            </div>
             <span className="contact-label">Correo electrónico</span>
-            <span className="contact-value">anthonydev45@gmail.com</span>
+            <span className="contact-value">anthony184514@gmail.com</span>
           </a>
 
           <a
@@ -35,6 +42,9 @@ function Contact() {
             rel="noopener noreferrer"
             className="contact-card"
           >
+            <div className="contact-icon">
+              <Code2 size={22} />
+            </div>
             <span className="contact-label">GitHub</span>
             <span className="contact-value">@anthonydev4514</span>
           </a>

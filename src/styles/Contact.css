@@ -35,6 +35,26 @@
     transform 0.2s ease;
 }
 
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(56, 189, 248, 0.12);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.4rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.contact-card:hover .contact-icon {
+  background-color: var(--accent);
+  color: #0f172a;
+}
+
 .contact-card:hover {
   border-color: var(--accent);
   transform: translateY(-3px);
